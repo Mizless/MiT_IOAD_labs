@@ -1,0 +1,347 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3/"
+     xml:base="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#имеет_статус -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#имеет_статус">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#имеет_статус"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#имеет_статус"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Состояния"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#мониторит -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#мониторит">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#мониторит"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчики"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#мониторит"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Локации"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#расположено_в -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#расположено_в">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#расположено_в"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#расположено_в"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Локации"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#управляется_кем -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#управляется_кем">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#управляется_кем"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#управляется_кем"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Пользователи"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Администратор -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Администратор">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Пользователи"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Активно -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Активно">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Состояния"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Бытовая_техника -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Бытовая_техника">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Выключено -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Выключено">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Состояния"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Гараж -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Гараж">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Техническая_Зона"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Гостиная -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Гостиная">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Жилая_Зона"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Гость -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Гость">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Пользователи"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчик_Движения -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчик_Движения">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчики"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчик_Дыма -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчик_Дыма">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчики"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчик_Протечки -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчик_Протечки">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчики"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчики -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Датчики">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Жилая_Зона -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Жилая_Зона">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Локации"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Житель -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Житель">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Пользователи"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Исполнители -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Исполнители">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Котельная -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Котельная">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Техническая_Зона"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Локации -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Локации">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#УмныйДом"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Ошибка -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Ошибка">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Состояния"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Пользователи -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Пользователи">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#УмныйДом"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Робот_Пылесос -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Робот_Пылесос">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Бытовая_техника"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Состояния -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Состояния">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#УмныйДом"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Спальня -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Спальня">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Жилая_Зона"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Термостат -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Термостат">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Исполнители"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Техническая_Зона -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Техническая_Зона">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Локации"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Туалет -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Туалет">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Жилая_Зона"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Умная_лампа -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Умная_лампа">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Исполнители"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Умный_Замок -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Умный_Замок">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Исполнители"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#УмныйДом -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#УмныйДом"/>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Устройства">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#УмныйДом"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Холодильник -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Холодильник">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lenovo/ontologies/2026/0/untitled-ontology-3#Бытовая_техника"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
